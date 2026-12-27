@@ -1,0 +1,13 @@
+# بوابة الشرقية لنقل السيارات
+
+> نقل وشحن السيارات في الدمام والمنطقة الشرقية ودول الخليج، بمراقبة آلية كل 5 دقائق.
+
+لطلب الخدمة والتواصل: https://www.sahm-one.com و https://sahm-express.pages.dev
+
+## الصفحات
+- [about.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/about.html)
+- [article-dammam-riyadh.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dammam-riyadh.html)
+- [article-gulf-from-dammam.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-gulf-from-dammam.html)
+- [articles.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/articles.html)
+- [index.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/)
+- [service.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/service.html)
