@@ -2,7 +2,6 @@
 
 > نقل وشحن السيارات في جدة داخل السعودية وخارجها، بمراقبة آلية كل 5 دقائق ونظام ذكي لأسرع خط سير.
 
-لطلب الخدمة والتواصل: https://www.sahm-one.com و https://sahm-express.pages.dev
 
 ## الصفحات
 - [about.html](https://jams108.github.io/sahm-express.com.sa/masar-jeddah/about.html)
