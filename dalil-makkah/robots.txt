@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jams108.github.io/sahm-express.com.sa/dalil-makkah/sitemap.xml
