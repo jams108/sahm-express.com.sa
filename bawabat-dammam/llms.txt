@@ -1,14 +1,14 @@
 # بوابة الشرقية لنقل السيارات
 
-> نقل وشحن السيارات في الدمام والمنطقة الشرقية ودول الخليج، بمراقبة آلية كل 5 دقائق.
+> نقل وشحن السيارات في الدمام، بمراقبة آلية كل 5 دقائق.
 
 
 ## الصفحات
-- [about.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/about.html)
-- [article-dammam-riyadh.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dammam-riyadh.html)
-- [article-gulf-from-dammam.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-gulf-from-dammam.html)
-- [articles.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/articles.html)
-- [index.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/)
-- [service.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/service.html)
-- [article-dealer-fast-turnover.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dealer-fast-turnover.html)
-- [article-exceptional-dammam.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-exceptional-dammam.html)
+- [من نحن: بوابة الشرقية لنقل السيارات](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/about.html): تعرف على بوابة الشرقية لنقل السيارات، موقع متخصص في نقل وشحن السيارات من الدمام والمنطقة الشرقية داخل المملكة وإلى دول الخليج.
+- [نقل سيارة من الدمام إلى الرياض: السعر والخطوات والتجهيز](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dammam-riyadh.html): دليل عملي لنقل سيارة من الدمام إلى الرياض: كم يبدأ السعر تقريباً، وايش يحدده، وكيف تجهز سيارتك وتوثق حالتها وتتابعها لين الاستلام.
+- [سيارة واقفة في معرضك بالدمام وعميلها في الرياض؟ لا تجمّد رأس مالك في الانتظار](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dealer-fast-turnover.html): نقل سيارات المعارض من الدمام إلى الرياض وجدة بدوران سريع ومراقبة كل 5 دقائق وخط سير ذاهب وراجع، بتواصل معنا للحصول على السعر
+- [مشروعك يتنقل بين مدن الشرقية وسيارتك وبيتك وراك؟ رتّب النقل كله بخطة واحدة](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-exceptional-dammam.html): مهندس في الدمام يتنقل بين المشاريع، كيف ينقل سيارته بأمان مع مراقبة كل 5 دقائق وخط سير ذاهب وراجع، وكيف يرتب أغراض بيته وخدماته من مكان واحد بدون ما يضيع وقته.
+- [شحن سيارة من الدمام إلى دول الخليج: المنافذ والأوراق والتجهيز](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-gulf-from-dammam.html): دليل شحن سيارة من الدمام والمنطقة الشرقية إلى دول الخليج: المنافذ البرية، الأوراق المطلوبة، تجهيز السيارة، وكيف تتجنب التأخير عند المعبر.
+- [نقل سيارات الدمام والمنطقة الشرقية](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/): بوابة الشرقية لنقل السيارات من الدمام والخبر والجبيل والأحساء إلى الرياض وجدة وباقي مدن المملكة ودول الخليج، بتواصل معنا للحصول على السعر
+- [خدمة نقل السيارات في الدمام والمنطقة الشرقية](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/service.html): تفاصيل خدمة نقل وشحن السيارات من الدمام والخبر والجبيل والأحساء: نطاق الخدمة وخطوات الطلب والأوراق المطلوبة وتجهيز السيارة والشروط العامة.
+- [مقالات نقل السيارات في الدمام](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/articles.html)
