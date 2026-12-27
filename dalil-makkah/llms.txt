@@ -1,13 +1,14 @@
 # دليل مكة لنقل السيارات
 
-> نقل وشحن السيارات في مكة المكرمة، بمراقبة آلية كل 5 دقائق.
+> نقل وشحن السيارات في مكة، بمراقبة آلية كل 5 دقائق.
 
 
 ## الصفحات
-- [about.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/about.html)
-- [article-makkah-jeddah.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-makkah-jeddah.html)
-- [article-umrah-car.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-umrah-car.html)
-- [articles.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/articles.html)
-- [index.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/)
-- [service.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/service.html)
-- [article-exceptional-makkah.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-exceptional-makkah.html)
+- [من نحن: دليل مكة لنقل السيارات](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/about.html): تعرف على دليل مكة لنقل السيارات: موقع متخصص في نقل وشحن السيارات من مكة المكرمة، يقدم معلومات مفيدة ويوجه طلبات الخدمة لشركاء النقل.
+- [وصلت مكة بسيارتك وبالك مشغول عليها؟ رتّب سيارتك وسكنك وأغراضك وتفرّغ لعمرتك بهدوء](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-exceptional-makkah.html): دليل هادئ للمعتمر والسائح القادم إلى مكة بسيارته: كيف يرتّب نقل سيارته ومواقفها وسكنه وأغراضه بدون توتر، ومتى يكون نقل السيارة أنسب من بقائها، مع روابط خدمات موثوقة في جدة والسعودية.
+- [نقل سيارات ضيوف الفندق في مكة: كيف تحل المشكلة قبل ما تتحول لشكوى؟](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-hotel-guest-cars-makkah.html): دليل عملي لمدير فندق في مكة: متى تقترح نقل سيارة الضيف بدل بقائها في المواقف، وكيف ترتّب الاستلام والتوثيق والتفويض بدون ما تعطّل الاستقبال أو تعد الضيف بما لا تملكه.
+- [نقل سيارة من مكة إلى جدة: دليل عملي قبل ما تطلب الخدمة](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-makkah-jeddah.html): كل ما تحتاج تعرفه عن نقل سيارة من مكة المكرمة إلى جدة: متى يكون النقل أنسب من السواقة، وايش يحدد السعر، والأوراق، وتجهيز السيارة، وكيف تتجنب زحمة المواسم.
+- [ايش تسوي بسيارتك وقت العمرة والسفر من مكة؟](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-umrah-car.html): دليل عملي لخيارات التعامل مع سيارتك وقت العمرة أو السفر من مكة المكرمة: النقل لمدينتك، أو التخزين الآمن، أو تركها عند قريب، مع خطوات التجهيز والتوثيق.
+- [نقل سيارات مكة المكرمة داخل المملكة وخارجها](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/): نقل وشحن السيارات من مكة المكرمة إلى جدة والرياض والطائف وباقي مدن المملكة ودول الخليج ومصر، مع مراقبة آلية كل 5 دقائق وتبليغ سريع وسعر واضح قبل الحجز.
+- [خدمة نقل السيارات في مكة المكرمة](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/service.html): تفاصيل خدمة نقل وشحن السيارات من مكة المكرمة: نطاق الخدمة وخطوات الطلب والأوراق المطلوبة وتجهيز السيارة والشروط العامة، مع مراقبة آلية كل 5 دقائق.
+- [مقالات نقل السيارات في مكة](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/articles.html)
