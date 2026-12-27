@@ -6,6 +6,7 @@
 
 ## الصفحات
 - [about.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/about.html)
+- [article-businessman-taif-riyadh.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/article-businessman-taif-riyadh.html)
 - [article-mountain-tips.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/article-mountain-tips.html)
 - [article-taif-jeddah.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/article-taif-jeddah.html)
 - [articles.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/articles.html)
