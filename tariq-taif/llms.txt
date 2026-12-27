@@ -12,3 +12,4 @@
 - [articles.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/articles.html)
 - [index.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/)
 - [service.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/service.html)
+- [article-exceptional-taif.html](https://jams108.github.io/sahm-express.com.sa/tariq-taif/article-exceptional-taif.html)

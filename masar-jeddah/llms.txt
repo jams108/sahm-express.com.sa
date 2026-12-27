@@ -12,3 +12,4 @@
 - [index.html](https://jams108.github.io/sahm-express.com.sa/masar-jeddah/)
 - [service.html](https://jams108.github.io/sahm-express.com.sa/masar-jeddah/service.html)
 - [article-housewife-jeddah-car.html](https://jams108.github.io/sahm-express.com.sa/masar-jeddah/article-housewife-jeddah-car.html)
+- [article-exceptional-jeddah.html](https://jams108.github.io/sahm-express.com.sa/masar-jeddah/article-exceptional-jeddah.html)

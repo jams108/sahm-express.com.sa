@@ -11,3 +11,4 @@
 - [articles.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/articles.html)
 - [index.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/)
 - [service.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/service.html)
+- [article-exceptional-makkah.html](https://jams108.github.io/sahm-express.com.sa/dalil-makkah/article-exceptional-makkah.html)

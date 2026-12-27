@@ -12,3 +12,4 @@
 - [index.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/)
 - [service.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/service.html)
 - [article-dealer-fast-turnover.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-dealer-fast-turnover.html)
+- [article-exceptional-dammam.html](https://jams108.github.io/sahm-express.com.sa/bawabat-dammam/article-exceptional-dammam.html)

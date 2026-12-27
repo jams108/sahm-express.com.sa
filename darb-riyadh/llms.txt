@@ -12,3 +12,4 @@
 - [index.html](https://jams108.github.io/sahm-express.com.sa/darb-riyadh/)
 - [service.html](https://jams108.github.io/sahm-express.com.sa/darb-riyadh/service.html)
 - [article-doctor-riyadh-car.html](https://jams108.github.io/sahm-express.com.sa/darb-riyadh/article-doctor-riyadh-car.html)
+- [article-exceptional-riyadh.html](https://jams108.github.io/sahm-express.com.sa/darb-riyadh/article-exceptional-riyadh.html)
